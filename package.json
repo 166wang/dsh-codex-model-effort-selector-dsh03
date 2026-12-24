@@ -1,0 +1,61 @@
+{
+  "name": "dsh-codex-model-effort-selector",
+  "version": "1.3.0-dsh0.3.0",
+  "description": "Codex desktop style model + reasoning-effort selector for DeepSeek Harness: one trigger, one popover, a model list pane and a pixel-replica effort slider.",
+  "type": "module",
+  "license": "MIT",
+  "icon": "./icon.svg",
+  "keywords": [
+    "dsh",
+    "deepseek-harness",
+    "plugin",
+    "codex",
+    "reasoning-effort",
+    "model-selector"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/166wang/dsh-codex-model-effort-selector-dsh03.git"
+  },
+  "homepage": "https://github.com/166wang/dsh-codex-model-effort-selector-dsh03#readme",
+  "bugs": {
+    "url": "https://github.com/166wang/dsh-codex-model-effort-selector-dsh03/issues"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./package.json": "./package.json",
+    "./locale/*.json": "./locale/*.json"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "icon.svg",
+    "locale",
+    "README.md",
+    "LICENSE",
+    "README.en.md"
+  ],
+  "peerDependencies": {
+    "@deepseek-ai/dsh": ">=0.3.0-rc.3 <0.4.0"
+  },
+  "engines": {
+    "dsh": "^0.3.0-rc.3"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-conversation",
+        "@deepseek-ai/dsh-client-ui-model-selection",
+        "@deepseek-ai/dsh-client-locale",
+        "@deepseek-ai/dsh-api-remotes"
+      ]
+    }
+  }
+}
