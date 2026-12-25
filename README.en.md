@@ -18,6 +18,12 @@
 
 **English** · [中文](README.md)
 
+![Real UI preview](docs/images/hero.png)
+
+![Drag from Off to Persistent ∞ in one motion](docs/images/effort-levels.png)
+
+![Auto corner button, three-state toggle and two-level model list](docs/images/features.png)
+
 ---
 
 ## Contents
