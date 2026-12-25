@@ -17,6 +17,12 @@
 
 [English](README.en.md) · **中文**
 
+![真实界面预览](docs/images/hero.png)
+
+![从 Off 一把拖到 Persistent ∞](docs/images/effort-levels.png)
+
+![Auto 角按钮、闪电三态与两级模型列表](docs/images/features.png)
+
 ---
 
 ## 目录
